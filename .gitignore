@@ -2,3 +2,5 @@
 /.venv
 /data
 /face_data
+facial_regcognition/data/classification_data/test_data/n000003/0116_02.jpg
+*.jpg
